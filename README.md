@@ -1,0 +1,2 @@
+# kirandulas
+Osztálykirándulás tervek
